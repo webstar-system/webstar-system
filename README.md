@@ -45,7 +45,7 @@ Da visão ao universo, do universo às soluções.
 
 ## WebStar System — o cérebro
 
-- **Motor da Reforma Tributária próprio**, com a calculadora oficial integrada como conferência.
+- **Motor da Reforma Tributária próprio**, com a calculadora oficial da Receita Federal integrada ao motor.
 - Emite **NF-e, NFC-e, NFS-e, CT-e, CT-e OS e MDF-e**, conforme o plano e o município.
 - A nota errada é barrada antes de sair: o XML é **validado contra o XSD oficial antes de transmitir**.
 - **Estoque, compras por XML, financeiro e caixa integrados**; o seu contador recebe o XML automaticamente.
@@ -72,7 +72,7 @@ antes da contratação.</sub>
 
 | App | Para |
 |---|---|
-| **PDV Off** | O caixa que continua vendendo sem internet — a nota sai quando a conexão volta (Windows). |
+| **PDV Off** | O caixa que continua vendendo sem internet; a NFC-e dessas vendas é emitida depois, no próprio PDV (Windows). |
 | **App Garçom** | Comandas e pedidos no salão (Android). |
 | **Autoatendimento** | Cardápio digital no totem e na TV (Android e Android TV). |
 | **App de Delivery** | Cardápio e pedidos online por loja (PWA). |
